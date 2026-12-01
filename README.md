@@ -1,6 +1,8 @@
 # Beauty and Wellness Data Science
 
 ## Week 1 · Problem definition
+ 
+Week 1 assignment for the YuvaIntern Data Science with Python Analyst Internship.
 
 This project proposes an analysis of public Sephora skincare reviews to help beauty retailers identify which product pages warrant a closer look. The study examines recommendation rates by category and skin type, along with recurring complaints about value, texture, fragrance, irritation and perceived performance.
 
